@@ -1,5 +1,11 @@
 # flutter_udid
 
+> **aGYM fork of 4.0.0, changed on iOS only.** The ID stays on the phone that created it
+> (`kSecAttrAccessibleAfterFirstUnlockThisDeviceOnly`), and entries of older versions are converted
+> in place, so the ID itself never changes. When the Keychain can't be read, `getUDID` fails with
+> `LOCKED` or `UNAVAILABLE`. It no longer answers with `identifierForVendor`, which differs from the
+> stored ID after a reinstall or on a phone set up from another one.
+
 [![pub package](https://img.shields.io/pub/v/flutter_udid.svg)](https://pub.dartlang.org/packages/flutter_udid)
 
 Plugin to retrieve a persistent UDID across app reinstalls on iOS, Android, Mac, Windows & Linux.
